@@ -17,19 +17,19 @@
   },
   "dependencies": {
     "@astrojs/markdown-satteri": "0.4.10",
-    "@fontsource-variable/geist": "^5.3.0",
-    "@fontsource-variable/geist-mono": "^5.3.0",
-    "astro": "^7.4.12"
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "astro": "^7.4.14"
   },
   "allowScripts": {
     "esbuild": true
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "knip": "^6.45.1",
-    "oxlint": "^1.94.0",
+    "knip": "^6.54.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2006",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3"
   }
